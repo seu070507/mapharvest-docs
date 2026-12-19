@@ -1,35 +1,37 @@
-# MapHarvest — Local Google Maps Leads Exporter
+# MapHarvest: Google Maps Leads & Email Export
 
-Official documentation, FAQ, and bug/feature tracker for **MapHarvest** (v1.1.0).
+Official documentation, FAQ, and issue tracker for **MapHarvest** (v1.2.1), a local browser extension for exporting Google Maps business leads, phone numbers, website emails, and social profiles into Excel CSV or Google Sheets.
 
-- **Website:** https://mapharvest.mifangame.fun/
+- **Official Website:** https://mapharvest.mifangame.fun/
 - **Chrome Web Store:** https://chromewebstore.google.com/detail/bfijhmndmibnnjhdeanpgobmalffgihj
 - **Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/cghephjemnngmjdpajimbhknmndemfam
+- **Firefox Add-ons:** https://addons.mozilla.org/en-US/firefox/addon/mapharvest-leads-exporter/
 - **Privacy Policy:** https://mapharvest.mifangame.fun/privacy
 - **Support:** support@mifangame.fun
 
 ## What MapHarvest Does
 
-MapHarvest is a free, local browser extension that exports public Google Maps business listings into Excel CSV or Google Sheets TSV without requiring an account, login, or Google Maps API key.
+MapHarvest exports public Google Maps business listings into Excel CSV or Google Sheets TSV locally in your browser without requiring an account, login, credit card, or Google Maps API key.
 
-- **Free Per-Search Limits:** 30, 60, or 120 leads per search query (matching Google Maps' ~120 single-query feed limit).
+- **Free Per-Search Limit:** Up to 120 leads per search query (matching Google Maps' single-query feed cap) with instant Pause and Resume.
 - **13 Exported Columns:** Search Query, Business Name, Category, Rating, Reviews, Phone, Email, Website, Facebook, Instagram, LinkedIn, Address, Google Maps URL.
-- **Local Website Email & Social Extraction:** Optionally fetches each listing's website inside your browser to extract public emails and Facebook/Instagram/LinkedIn links while filtering out `noreply`, `sentry.io`, `wixpress.com`, and image filenames (e.g., `logo@2x.png`).
-- **Clean Spreadsheet Output:** UTF-8 BOM RFC-4180 CSV (safe international phone formatting and CJK/accented text in Excel) plus one-click TSV clipboard copy for Google Sheets.
-- **Ads & Tracking Stripped:** Skips Sponsored ad cards and strips `utm_*`, `gclid`, and `fbclid` tracking parameters.
-- **Supported Domains:** Google Maps `.com`, `.hk`, `.co.uk`, `.de`, `.es`, `.fr`, `.co.jp`, `.com.br`, and `maps.google.com` with 6 UI languages (EN, ZH, ES, PT, FR, DE).
+- **Local Website Email & Social Extraction:** Visits each listing's website and contact page inside your browser to extract public emails and Facebook, Instagram, and LinkedIn links while filtering out `noreply`, `sentry.io`, `wixpress.com`, and asset filenames (such as `logo@2x.png`).
+- **Pinned Side Panel & Folder Routing:** Dock MapHarvest as an in-page side panel on Google Maps while working, and save UTF-8 BOM RFC-4180 CSV files automatically under `{RootFolder}/{SearchQuery}/timestamp.csv` (with Excel phone protection) or copy TSV rows directly into Google Sheets.
+- **Ads & Tracking Stripped:** Skips Sponsored ad cards and strips Google redirect wrappers plus `utm_*`, `gclid`, and `fbclid` parameters.
+- **15 Regional Google Maps Domains:** Works across `.com`, `.co.uk`, `.ca`, `.com.au`, `.de`, `.fr`, `.es`, `.it`, `.co.jp`, `.com.hk`, `.com.sg`, `.com.br`, `.com.mx`, `.co.in`, and `maps.google.com`.
 
-## Quick Comparison
+## Feature Comparison
 
 | Feature | MapHarvest | Outscraper | Instant Data Scraper |
 | :--- | :--- | :--- | :--- |
-| Runs Locally in Browser | Yes | No (Cloud) | Yes |
+| Runs Locally in Browser | Yes (Chrome, Edge, Firefox) | No (Cloud) | Yes |
 | Account / Login Required | No | Yes | No |
 | Website Email & Socials | Built-in local scan | Paid add-on | No |
+| Pinned Panel & Query Subfolders | Yes | Web dashboard | No |
 | Excel Phone Protection & UTM Cleanup | Yes | Partial | No |
-| Best Use Case | Fast local lists (30–120/query) | 10,000+ nationwide cloud jobs | Generic non-Maps HTML tables |
+| Best Use Case | Fast local lists (up to 120/query) | 10,000+ nationwide cloud jobs | Generic non-Maps HTML tables |
 
-## Guides
+## Guides & Troubleshooting
 
 - [How to Export Google Maps Leads to Excel or Google Sheets](https://mapharvest.mifangame.fun/how-to-export-google-maps-to-excel)
 - [MapHarvest vs Outscraper vs Instant Data Scraper](https://mapharvest.mifangame.fun/mapharvest-vs-outscraper-instant-data-scraper)
@@ -38,4 +40,4 @@ MapHarvest is a free, local browser extension that exports public Google Maps bu
 
 ## Report an Issue
 
-Found a regional Google Maps layout change or missing field? Open an issue in this repository with your browser version, Google Maps domain (e.g. `.de`, `.co.uk`), and an example query.
+Open a [GitHub Issue](https://github.com/seu070507/mapharvest-docs/issues) or email `support@mifangame.fun` with your browser name, MapHarvest version, and the regional Google Maps domain you were using.
